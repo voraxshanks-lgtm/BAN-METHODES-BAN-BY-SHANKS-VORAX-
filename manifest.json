@@ -1,0 +1,13 @@
+
+{
+  "name": "THE SUPREMARCY VORAX EMPIRE",
+  "short_name": "VORAX EMPIRE",
+  "description": "Official digital platform of THE SUPREMARCY VORAX EMPIRE",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait",
+  "icons": []
+}
